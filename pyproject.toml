@@ -30,7 +30,7 @@ taxi_duration = "taxi_duration.cli:cli"
 
 [dependency-groups]
 dev = [
-    "httpx2>=2.13.1",
+    "httpx2>=2.16.2",
     "ipykernel>=7.3.0",
     "ipywidgets>=8.1.9",
     "nbconvert==7.17.2",
